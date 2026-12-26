@@ -1,0 +1,43 @@
+{
+ "llm": "Qwen/Qwen2.5-1.5B-Instruct",
+ "images": 100,
+ "seed": 2,
+ "plain": {
+  "all_checks_passed": 0.0,
+  "shared_checks_passed": 0.45,
+  "failure_rate": {
+   "numbers": 0.43,
+   "conclusion": 0.0,
+   "zones": 1.0,
+   "unsupported": 0.04,
+   "treatment": 0.0,
+   "confidence": 0.03,
+   "comparison": 0.0,
+   "overclaim": 0.47,
+   "caution": 0.99
+  }
+ },
+ "grounded": {
+  "all_checks_passed": 0.71,
+  "shared_checks_passed": 0.73,
+  "failure_rate": {
+   "numbers": 0.0,
+   "conclusion": 0.0,
+   "zones": 0.0,
+   "unsupported": 0.0,
+   "treatment": 0.0,
+   "confidence": 0.0,
+   "comparison": 0.01,
+   "overclaim": 0.26,
+   "caution": 0.02
+  }
+ },
+ "grounded+check": {
+  "llm_passed_by_attempt": [
+   0.71,
+   0.73,
+   0.87
+  ],
+  "template_used": 0.13
+ }
+}

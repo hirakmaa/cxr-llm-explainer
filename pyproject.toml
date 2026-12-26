@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cxr-llm-explainer"
+version = "0.1.0"
+description = "A CNN reads a chest X-ray, a local LLM explains the result, and a checker verifies every claim."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hirak Mazumdar" }]
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+include = ["cxr_llm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

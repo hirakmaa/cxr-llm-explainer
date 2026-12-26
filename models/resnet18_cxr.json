@@ -1,0 +1,44 @@
+{
+  "backbone": "resnet18.a1_in1k",
+  "threshold": 0.2383,
+  "temperature": 0.9772,
+  "val_auc": 0.9974,
+  "training": {
+    "epochs": 6,
+    "batch_size": 32,
+    "lr": 0.0003,
+    "seed": 0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2986,
+      "val_auc": 0.9848
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0856,
+      "val_auc": 0.9952
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0513,
+      "val_auc": 0.9953
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0343,
+      "val_auc": 0.9958
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0236,
+      "val_auc": 0.997
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0226,
+      "val_auc": 0.9974
+    }
+  ]
+}
